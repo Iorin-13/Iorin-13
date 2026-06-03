@@ -1,7 +1,8 @@
 ## Hi there 👋
 
-###Name: Iori Hata
-####University: The University of Osaka
+### Name: Iori Hata
+
+#### University: The University of Osaka
 <!--
 **Iorin-13/Iorin-13** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
