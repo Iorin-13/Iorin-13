@@ -1,8 +1,13 @@
 ## Hi there 👋
 
-### Name: Iori Hata
+### Name
+Iori Hata
 
-#### University: The University of Osaka
+#### University
+The University of Osaka
+
+### Interest
+Environment, Distribution Network, Deep Learning, Graph, Optimization, Freeze Dry, Phase Field
 <!--
 **Iorin-13/Iorin-13** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
