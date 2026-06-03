@@ -3,7 +3,7 @@
 ### Name
 Iori Hata
 
-#### University
+### University
 The University of Osaka
 
 ### Interest
